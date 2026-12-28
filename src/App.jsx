@@ -58,6 +58,26 @@ function App() {
           </p>
         </article>
       </section>
+
+      <br />
+
+      <section>
+        <h2>Tecnologías</h2>
+        <ul>
+          <li>
+            <strong>Backend:</strong> Java, Spring Boot, Python, Flask, APIs REST
+          </li>
+          <li>
+            <strong>Bases de datos:</strong> PostgreSQL, SQL, SQLAlchemy
+          </li>
+          <li>
+            <strong>Frontend:</strong> HTML5, CSS3, JavaScript
+          </li>
+          <li>
+            <strong>Herramientas:</strong> Git, GitHub, Swagger / OpenAPI
+          </li>
+        </ul>
+      </section>
     </main>
   )
 }
