@@ -78,6 +78,28 @@ function App() {
           </li>
         </ul>
       </section>
+
+      <br />
+
+      <section>
+        <h2>Contacto</h2>
+        <ul>
+          <li>
+            <strong>LinkedIn:</strong>{' '}
+            <a
+              href="https://www.linkedin.com/in/facundo-a-rios"
+              target="_blank"
+              rel="noreferrer"
+            >
+              www.linkedin.com/in/facundo-a-rios
+            </a>
+          </li>
+          <li>
+            <strong>Email:</strong>{' '}
+            <a href="mailto:facundorios26@gmail.com">facundorios26@gmail.com</a>
+          </li>
+        </ul>
+      </section>
     </main>
   )
 }
