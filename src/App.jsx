@@ -17,6 +17,47 @@ function App() {
           <li>Programación Web Full Stack e IA — Fundación Pescar (Programa de formación)</li>
         </ul>
       </section>
+
+      <section>
+        <h2>Proyectos</h2>
+        <article>
+          <h3>El Transportador</h3>
+          <p>Proyecto en equipo · Backend y BD · Oct – Nov 2024</p>
+          <p>
+            <strong>Descripción:</strong> Sistema de gestión de flota y
+            mantenimiento desarrollado en equipo para la UNGS. A cargo del
+            backend y la base de datos, exponiendo la API REST que consumen las
+            interfaces frontend desarrolladas por el resto del equipo.
+          </p>
+          <p>
+            <strong>Tareas destacadas:</strong> modelado relacional con
+            SQLAlchemy y PostgreSQL; órdenes de compra automáticas y manuales y
+            triggers en base de datos para bitácoras de auditoría; serialización
+            JSON y documentación de endpoints con Swagger.
+          </p>
+          <p>
+            <strong>Tecnologías:</strong> Python, Flask, PostgreSQL, SQLAlchemy,
+            APIs REST, Swagger / OpenAPI
+          </p>
+          <p>
+            <a
+              href="https://github.com/Grupo-4-LCS-UNGS/back"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Código backend
+            </a>{' '}
+            ·{' '}
+            <a
+              href="https://github.com/Grupo-4-LCS-UNGS"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Organización del equipo
+            </a>
+          </p>
+        </article>
+      </section>
     </main>
   )
 }
